@@ -18,5 +18,6 @@ public class Calculator {
     }
 
     public boolean isPositive(int number) {
-    return number > 0;
+        return number > 0;
+    }
 }
